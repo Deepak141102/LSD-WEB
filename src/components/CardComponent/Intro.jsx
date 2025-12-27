@@ -34,8 +34,7 @@ export default function Intro() {
     md:left-[-10px] md:top-1/2 
     md:-translate-y-1/2
   "
->
-  Hi!
+>Hi!
 </div>
 
         </div>
